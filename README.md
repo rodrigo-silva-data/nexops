@@ -3,6 +3,8 @@
 **App de cálculo de carga térmica para técnicos de climatização em campo, com relatório técnico e lista de materiais gerados automaticamente.**
 Nasceu na operação de Fortaleza e virou o case do programa AI Product Builder da Tera.
 
+### 🎬 [Ver o vídeo de demonstração no LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7493427761240481792/)
+
 ---
 
 ## Processo antes
@@ -28,6 +30,9 @@ flowchart LR
     C --> D[Relatório técnico<br/>materiais + valores de referência]
     D --> E[Planejamento da instalação]
 ```
+
+## Visão de produto
+O projeto foi pensado como produto, não só como ferramenta: **problema + usuário + tecnologia + experiência + negócio**. Telas, fluxos, regras de cálculo e automações foram desenhados para transformar um processo técnico complexo em algo que o técnico usa em minutos, no celular.
 
 ## Resultados
 - Fim dos formulários em papel
